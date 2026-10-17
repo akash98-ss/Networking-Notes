@@ -323,7 +323,7 @@ PC3 ─── PC4
 The **Open Systems Interconnection** model — 7 layers describing how network communication works.
 
 **Mnemonic (top → bottom):** **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing  
-**Mnemonic (bottom → top):** **P**lease **D**on't **T**hrow **S**ausage **P**izza **A**way
+**Mnemonic (bottom → top):** **P**lease **D**o**N**'t **T**hrow **S**ausage **P**izza **A**way
 
 ### OSI Layers + Attack Map
 
